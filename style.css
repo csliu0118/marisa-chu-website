@@ -26,7 +26,7 @@ main a{color:var(--accent)}
 .intro{font-size:1.15rem;color:var(--muted)}
 .button{display:inline-block;padding:.7rem 1.4rem;border-radius:6px;background:var(--accent);color:#fff!important;text-decoration:none;font-weight:600}
 @media (prefers-color-scheme:dark){.button,button{color:#111!important}}
-.boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.25rem;margin-top:2.5rem}
+.boxes{display:grid;grid-template-columns:1fr;gap:3rem;margin-top:2.5rem}
 .box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:1.25rem}
 .box p{margin:0}
 details{border-bottom:1px solid var(--line);padding:1rem 0}

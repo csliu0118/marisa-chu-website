@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Marisa Chu, Chiropractor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="left"><a href="index.html">Home</a><a href="faq.html">FAQ</a></nav>
+  <a class="logo" href="index.html"><img src="logo.svg" alt="Marisa Chu, Chiropractor logo"></a>
+  <nav class="right"><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a></nav>
+</header>
+<main>
+  <h1>Contact</h1>
+  <p>Send a message to ask a question or request an appointment, and I'll reply by email. You can also write directly to <a href="mailto:you@example.com">you@example.com</a>. [Add your office phone, address, and hours here.]</p>
+  <p>Please don't include sensitive medical details in this form.</p>
+  <!-- Replace YOUR_FORM_ID with the ID from your free Formspree form (formspree.io) -->
+  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <label>Name <input type="text" name="name" required autocomplete="name"></label>
+    <label>Email <input type="email" name="email" required autocomplete="email"></label>
+    <label>Message <textarea name="message" required></textarea></label>
+    <button type="submit">Send message</button>
+  </form>
+</main>
+<footer>© 2026 Marisa Chu</footer>
+</body>
+</html>
